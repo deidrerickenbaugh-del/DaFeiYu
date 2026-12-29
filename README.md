@@ -7,6 +7,9 @@
 
 Basin.prefab 是独立脸盆。角色头部也保留了隐藏的佩戴网格和收起呆毛的替换网格，需自行控制显隐。此包没有地图交互脚本、AI 服务或 VRChat 上传绑定。
 
+## 角色声音
+Assets/DaFeiYu/Voice 收录 9 段地图角色原声。按地图原有顺序分别为开心2、开心、开心3、兴奋与开心、感叹、疑惑、沮丧与同情、哼小调、少见的歌声。可直接拖入 AudioSource 的 AudioClip 栏播放。预制体没有自动触发声音的脚本。
+
 ## Blender
 用 Blender 5.2 打开 Source/DaFeiYu.blend。角色有 48 根骨骼，选中骨架后可在动作编辑器中切换 6 个基础动作。脸盆是旁边独立的 Basin 对象，材质近似还原 Unity 效果。Source/DaFeiYu.glb 是带绑定和 6 个基础动作的角色交换文件，不含脸盆。15 段额外动画位于 Unity 的 Model/Captures 目录。
 
@@ -14,3 +17,4 @@ Basin.prefab 是独立脸盆。角色头部也保留了隐藏的佩戴网格和�
 [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.zh-hans) 允许商用、改模和再发布。请保留署名、附上来源与许可链接，并注明改动。
 
 署名示例：大肥鱼（DaFeiYu）｜大肥鱼 AI 陪伴室项目组｜来源（填写作品链接）｜CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ ｜改动（填写实际改动）
+
