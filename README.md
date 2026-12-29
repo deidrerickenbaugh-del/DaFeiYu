@@ -1,5 +1,7 @@
 # 大肥鱼 · DaFeiYu
 
+**作者及转载署名：B站地球OL官方**
+
 来自 VRChat「大肥鱼 AI 陪伴室」的角色模型、骨骼、动作和小脸盆。
 
 ## Unity
@@ -16,5 +18,6 @@ Assets/DaFeiYu/Voice 收录 9 段地图角色原声。按地图原有顺序分�
 ## 授权
 [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.zh-hans) 允许商用、改模和再发布。请保留署名、附上来源与许可链接，并注明改动。
 
-署名示例：大肥鱼（DaFeiYu）｜大肥鱼 AI 陪伴室项目组｜来源（填写作品链接）｜CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ ｜改动（填写实际改动）
+署名示例：大肥鱼（DaFeiYu）｜B站地球OL官方｜https://github.com/deidrerickenbaugh-del/DaFeiYu｜CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ ｜改动（填写实际改动）
+
 
